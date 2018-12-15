@@ -1,4 +1,4 @@
-* Chapter 01 - Welcome
+* [Chapter 01 - Welcome][c01]
     * Lesson 01 - Instructions
     * Lesson 02 - Tips
 * Chapter 02 - SQL for Data Analysis
@@ -55,3 +55,7 @@
     * Lesson 02 - Design
     * Lesson 03 - Data Visualization in Tableau
     * Lesson 04 - Making Dashboard & Stories in Tableau
+
+
+
+[c01]: https://github.com/AndersonUyekita/ND111_data_science_foundations_02/wiki/Chapter-01

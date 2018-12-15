@@ -12,7 +12,7 @@ This is the second course of the Nanodegree of Data Science from Coursera.
 
 I want to finish this course in two weeks. It includes the Optional videos and chapters.
 
-#### Syllabus
+## Syllabus
 
 * Chapter 01 - Welcome
     * Lesson 01 - Instructions

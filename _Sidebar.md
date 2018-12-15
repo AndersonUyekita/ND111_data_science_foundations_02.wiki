@@ -1,3 +1,4 @@
+* [Home][home]
 * [Chapter 01 - Welcome][c01]
     * Lesson 01 - Instructions
     * Lesson 02 - Tips
@@ -57,6 +58,6 @@
     * Lesson 04 - Making Dashboard & Stories in Tableau
 
 
-
+[home]: https://github.com/AndersonUyekita/ND111_data_science_foundations_02/wiki
 [c01]: https://github.com/AndersonUyekita/ND111_data_science_foundations_02/wiki/Chapter-01
 [c02]: https://github.com/AndersonUyekita/ND111_data_science_foundations_02/wiki/Chapter-02

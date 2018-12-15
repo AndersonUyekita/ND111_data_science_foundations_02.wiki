@@ -1,6 +1,6 @@
 * [Home][home]
 * [Chapter 01 - Welcome][c01]
-    * Lesson 01 - Instructions
+    * [Lesson 01 - Instructions][nd111_c01_les01]
     * Lesson 02 - Tips
 * [Chapter 02 - SQL for Data Analysis][c02]
     * Lesson 01 - Basic SQL
@@ -61,3 +61,4 @@
 [home]: https://github.com/AndersonUyekita/ND111_data_science_foundations_02/wiki
 [c01]: https://github.com/AndersonUyekita/ND111_data_science_foundations_02/wiki/Chapter-01
 [c02]: https://github.com/AndersonUyekita/ND111_data_science_foundations_02/wiki/Chapter-02
+[nd111_c01_les01]: https://github.com/AndersonUyekita/ND111_data_science_foundations_02/wiki/nd111_c01_les01

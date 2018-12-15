@@ -1,9 +1,9 @@
 * [Home][home]
 * [Chapter 01 - Welcome][c01]
-    * [Lesson 01 - Instructions][nd111_c01_les01]
+    * Lesson 01 - Instructions
     * Lesson 02 - Tips
 * [Chapter 02 - SQL for Data Analysis][c02]
-    * Lesson 01 - Basic SQL
+    * [Lesson 01 - Basic SQL][nd111_c01_les01]
     * Lesson 02 - SQL Joins
     * Lesson 03 - SQL Aggregations
     * Lesson 04 - (Optional) SQL Subqueries & Temporary Tables (Advanced)

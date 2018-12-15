@@ -1,7 +1,7 @@
 * [Chapter 01 - Welcome][c01]
     * Lesson 01 - Instructions
     * Lesson 02 - Tips
-* Chapter 02 - SQL for Data Analysis
+* [Chapter 02 - SQL for Data Analysis][c02]
     * Lesson 01 - Basic SQL
     * Lesson 02 - SQL Joins
     * Lesson 03 - SQL Aggregations
@@ -59,3 +59,4 @@
 
 
 [c01]: https://github.com/AndersonUyekita/ND111_data_science_foundations_02/wiki/Chapter-01
+[c02]: https://github.com/AndersonUyekita/ND111_data_science_foundations_02/wiki/Chapter-02
